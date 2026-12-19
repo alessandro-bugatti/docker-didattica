@@ -39,6 +39,13 @@ Sostituisci `<PROJECT_NAME>` con il valore impostato nel `.env`.
 
 Le porte sono quelle impostate nel `.env`.
 
+## Pubblicazione temporanea su Internet
+
+Dopo aver verificato il progetto in locale, puoi pubblicarlo su AlwaysData Free
+seguendo la [guida al deploy](docs/deploy-alwaysdata.md). Docker Compose resta
+l'ambiente locale: sul server il progetto viene eseguito con PHP e MariaDB
+gestiti da AlwaysData.
+
 ## Struttura
 
 ```
