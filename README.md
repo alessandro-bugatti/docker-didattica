@@ -91,6 +91,13 @@ cd ../progetto-x
 docker compose up -d
 ```
 
+### 4. Condividere temporaneamente un progetto su Internet
+
+Per mostrare online un progetto alla volta senza mantenere una VPS, consulta
+la [guida a GitHub Codespaces](progetto-template/docs/deploy-codespaces.md).
+Il progetto continua a essere eseguito con Docker Compose; il link pubblico è
+raggiungibile solo mentre il Codespace è attivo.
+
 ## Vantaggi rispetto al vecchio approccio
 
 | | Prima | Ora |
