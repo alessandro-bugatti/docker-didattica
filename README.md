@@ -91,12 +91,12 @@ cd ../progetto-x
 docker compose up -d
 ```
 
-### 4. Pubblicare temporaneamente un progetto su Internet
+### 4. Condividere temporaneamente un progetto su Internet
 
 Per mostrare online un progetto alla volta senza mantenere una VPS, consulta
-la [guida al deploy su AlwaysData Free](progetto-template/docs/deploy-alwaysdata.md).
-Lo sviluppo locale continua a usare Docker Compose; AlwaysData esegue il codice
-PHP nel proprio ambiente gestito.
+la [guida a GitHub Codespaces](progetto-template/docs/deploy-codespaces.md).
+Il progetto continua a essere eseguito con Docker Compose; il link pubblico è
+raggiungibile solo mentre il Codespace è attivo.
 
 ## Vantaggi rispetto al vecchio approccio
 

@@ -39,12 +39,13 @@ Sostituisci `<PROJECT_NAME>` con il valore impostato nel `.env`.
 
 Le porte sono quelle impostate nel `.env`.
 
-## Pubblicazione temporanea su Internet
+## Anteprima temporanea su Internet
 
-Dopo aver verificato il progetto in locale, puoi pubblicarlo su AlwaysData Free
-seguendo la [guida al deploy](docs/deploy-alwaysdata.md). Docker Compose resta
-l'ambiente locale: sul server il progetto viene eseguito con PHP e MariaDB
-gestiti da AlwaysData.
+Dopo aver verificato il progetto in locale, puoi renderlo raggiungibile
+temporaneamente tramite GitHub Codespaces seguendo la
+[guida alla pubblicazione](docs/deploy-codespaces.md). Il progetto continua a
+essere eseguito con Docker Compose e il link funziona solo mentre il Codespace
+è attivo.
 
 ## Struttura
 
